@@ -1,0 +1,14 @@
+[
+  {
+    "domain": "cnmc.bsnl.co.in",
+    "hostOnly": true,
+    "httpOnly": true,
+    "name": "CNMCSESSID",
+    "path": "/",
+    "sameSite": "strict",
+    "secure": true,
+    "session": true,
+    "storeId": "0",
+    "value": "2g6v9tfcik2i0mtuhnf8t4dre1"
+  }
+]
